@@ -27,4 +27,6 @@
 
 모든 신고는 비밀이 보장되며, 조사 후 공정한 제재가 이루어집니다.
 
-본 강령은 [https://www.contributor-covenant.org/ko/version/1/4/code-of-conduct.html](기여자 규약) 1.4 버전을 따릅니다.
+본 강령은 [기여자 규약] 1.4 버전을 따릅니다.
+
+[기여자 규약]: https://www.contributor-covenant.org/ko/version/1/4/code-of-conduct.html
